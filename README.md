@@ -92,15 +92,3 @@ I also work as an IT technician at **DHMİ** (General Directorate of State Airpo
 > Most of my work lives in private client repositories, so this profile shows only a small part of it.
 
 </details>
-
-### İstatistikler
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emirceliksu&show_icons=true&hide_border=true&theme=graywhite&hide_title=true" height="150" alt="GitHub istatistikleri"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirceliksu&layout=compact&hide_border=true&theme=graywhite" height="150" alt="En çok kullanılan diller"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emirceliksu/emirceliksu/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/emirceliksu/emirceliksu/output/github-contribution-grid-snake.svg" alt="Katkı grafiği"/>
-</picture>
