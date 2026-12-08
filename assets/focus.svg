@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Calisma alanlari: ERP/MRP, yapay zeka, sunucu, ag altyapisi, siber guvenlik">
+  <rect width="900" height="200" rx="10" fill="#F5F7F9" stroke="#DCE3EA"/>
+  <text x="28" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#1F4E79">ÇALIŞMA ALANLARI</text>
+  <rect x="28" y="46" width="30" height="2" fill="#1F4E79"/>
+
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <g>
+      <rect x="28" y="70" width="156" height="104" rx="7" fill="#FFFFFF" stroke="#DCE3EA"/>
+      <rect x="28" y="70" width="156" height="3" rx="1.5" fill="#1F4E79"/>
+      <text x="44" y="100" font-size="13" font-weight="700" fill="#11161C">ERP / MRP</text>
+      <text x="44" y="121" font-size="11" fill="#5A6672">Üretim planlama,</text>
+      <text x="44" y="136" font-size="11" fill="#5A6672">stok, personel,</text>
+      <text x="44" y="151" font-size="11" fill="#5A6672">puantaj</text>
+    </g>
+    <g>
+      <rect x="200" y="70" width="156" height="104" rx="7" fill="#FFFFFF" stroke="#DCE3EA"/>
+      <rect x="200" y="70" width="156" height="3" rx="1.5" fill="#2A6FA3"/>
+      <text x="216" y="100" font-size="13" font-weight="700" fill="#11161C">Yapay Zeka</text>
+      <text x="216" y="121" font-size="11" fill="#5A6672">Kuruma özel model</text>
+      <text x="216" y="136" font-size="11" fill="#5A6672">eğitimi, veri dışarı</text>
+      <text x="216" y="151" font-size="11" fill="#5A6672">çıkmadan</text>
+    </g>
+    <g>
+      <rect x="372" y="70" width="156" height="104" rx="7" fill="#FFFFFF" stroke="#DCE3EA"/>
+      <rect x="372" y="70" width="156" height="3" rx="1.5" fill="#4A90C4"/>
+      <text x="388" y="100" font-size="13" font-weight="700" fill="#11161C">Sunucu ve Sistem</text>
+      <text x="388" y="121" font-size="11" fill="#5A6672">Linux / Windows,</text>
+      <text x="388" y="136" font-size="11" fill="#5A6672">sanal altyapı,</text>
+      <text x="388" y="151" font-size="11" fill="#5A6672">yedekleme, DR</text>
+    </g>
+    <g>
+      <rect x="544" y="70" width="156" height="104" rx="7" fill="#FFFFFF" stroke="#DCE3EA"/>
+      <rect x="544" y="70" width="156" height="3" rx="1.5" fill="#2A6FA3"/>
+      <text x="560" y="100" font-size="13" font-weight="700" fill="#11161C">Ağ Altyapısı</text>
+      <text x="560" y="121" font-size="11" fill="#5A6672">Fiber, switch/router,</text>
+      <text x="560" y="136" font-size="11" fill="#5A6672">VLAN, site-to-site</text>
+      <text x="560" y="151" font-size="11" fill="#5A6672">VPN</text>
+    </g>
+    <g>
+      <rect x="716" y="70" width="156" height="104" rx="7" fill="#FFFFFF" stroke="#DCE3EA"/>
+      <rect x="716" y="70" width="156" height="3" rx="1.5" fill="#13293D"/>
+      <text x="732" y="100" font-size="13" font-weight="700" fill="#11161C">Siber Güvenlik</text>
+      <text x="732" y="121" font-size="11" fill="#5A6672">Zafiyet taraması,</text>
+      <text x="732" y="136" font-size="11" fill="#5A6672">sızma testi, firewall,</text>
+      <text x="732" y="151" font-size="11" fill="#5A6672">2FA, loglama</text>
+    </g>
+  </g>
+</svg>
