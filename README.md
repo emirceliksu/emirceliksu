@@ -18,7 +18,7 @@ Kurumsal yazılım ve bu yazılımın çalıştığı altyapıyı birlikte kuruy
 
 Ankara'da kurduğum **MecCode** ile savunma sanayi ve mühendislik firmaları için yerinde (on-premise) çalışan ERP/MRP ve üretim planlama sistemleri geliştiriyorum; geliştirdiğim sistem MY ATAK ve KYM Mühendislik gibi firmalarda aktif kullanımda. Yazılımın yanı sıra sunucu, ağ, yedekleme ve güvenlik tarafını da kuruyor; firmaların kendi veri ve süreçleriyle çalışan özel yapay zeka modelleri eğitiyorum.
 
-Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi Genel Müdürlüğü) bilgisayar teknisyeni olarak görev yapıyor; donanım kurulumu, bakım-onarım, yazılım kurulumları ve kullanıcı desteği işlerini yürütüyorum.
+Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi) bilişim teknisyeni olarak görev yapıyor; ağ altyapısı, firewall yapılandırması ve sistem bakımı süreçlerinde çalışıyorum.
 
 ### Çalışma alanlarım
 
@@ -38,6 +38,7 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi Genel Müdürlü
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -46,6 +47,12 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi Genel Müdürlü
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D)
+
+**Mobil ve Oyun**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
 **Backend ve Veritabanı**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -57,6 +64,7 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi Genel Müdürlü
 ![Linux](https://img.shields.io/badge/Linux-333?style=flat-square&logo=linux&logoColor=FCC624)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
@@ -79,7 +87,7 @@ I build custom business software together with the infrastructure it runs on.
 
 Through **MecCode**, the company I founded in Ankara, I develop on-premise ERP/MRP and production-planning systems for defence-industry and engineering companies — currently in active use at firms such as MY ATAK and KYM Mühendislik. Alongside the software I set up the servers, networking, backup and security that keep it running, and I train company-specific AI models on clients' own data and processes.
 
-I also work as a computer technician at **DHMİ** (General Directorate of State Airports Authority), handling hardware setup, maintenance and repair, software installation and end-user support.
+I also work as an IT technician at **DHMİ** (General Directorate of State Airports Authority), handling network infrastructure, firewall configuration and system maintenance.
 
 ### What I work on
 
