@@ -53,6 +53,8 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi) bilişim teknis
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
 **Backend ve Veritabanı**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -68,7 +70,7 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi) bilişim teknis
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMTAwIDIwIDEwIDEwIDAgMDAwLTIwem0wIDNhNyA3IDAgMTEwIDE0IDcgNyAwIDAxMC0xNHptMCAzLjVhMy41IDMuNSAwIDEwMCA3IDMuNSAzLjUgMCAwMDAtN3oiLz48L3N2Zz4=)
 
 > Çalışmalarımın büyük bölümü müşteri firmalara ait özel repolarda olduğu için bu profilde yalnızca küçük bir kısmı görünüyor.
 
