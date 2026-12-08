@@ -1,127 +1,102 @@
-﻿<div align="center">
+<h1 align="center">Muhammed Emir Çeliksu</h1>
 
-<!-- GLITCH BANNER -->
-<img src="./assets/banner.svg" width="100%" alt="glitch banner"/>
+<p align="center">
+  Yazılım ve Sistem Uzmanı · <a href="https://meccode.com/">MecCode</a> Kurucusu · Ankara, Türkiye
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://meccode.com/"><img src="https://img.shields.io/badge/Web-meccode.com-1F4E79?style=flat-square" alt="Web"/></a>
+  <a href="https://www.linkedin.com/in/muhammed-emir-%C3%A7eliksu-3b8b6820a/"><img src="https://img.shields.io/badge/LinkedIn-Ba%C4%9Flan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:info@meccode.com"><img src="https://img.shields.io/badge/E--posta-info@meccode.com-555?style=flat-square" alt="E-posta"/></a>
+</p>
 
-<!-- CYBER TYPING SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=20&pause=800&color=FF0040&center=true&vCenter=true&width=700&lines=%5BSYSTEM+INITIALIZING...%5D;%3E+Loading+Emir+Celiksu...+%5BOK%5D;%3E+Full+Stack+Developer+init...+%5BOK%5D;%3E+Cybersecurity+modules+loaded...+%5BOK%5D;%3E+Go+%7C+C%23+%7C+Python+%7C+TypeScript+ready;%3E+Target+acquired.+Let%27s+build+something." alt="Typing SVG"/>
-</a>
+---
 
-<br/><br/>
+### Hakkımda
 
-<!-- BADGES -->
-<img src="https://komarev.com/ghpvc/?username=emirceliksu&label=SYSTEM+PINGS&color=ff0040&style=for-the-badge&labelColor=0a0009" />
-&nbsp;
-<a href="https://github.com/emirceliksu?tab=followers">
-  <img src="https://img.shields.io/github/followers/emirceliksu?label=FOLLOWERS&style=for-the-badge&color=ff0040&labelColor=0a0009&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/emirceliksu?tab=following">
-  <img src="https://img.shields.io/github/following/emirceliksu?label=FOLLOWING&style=for-the-badge&color=ff0040&labelColor=0a0009&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<img src="https://img.shields.io/badge/STATUS-ONLINE-ff0040?style=for-the-badge&labelColor=0a0009&logo=statuspage&logoColor=ff0040"/>
+Kurumsal yazılım ve bu yazılımın çalıştığı altyapıyı birlikte kuruyorum.
 
-</div>
+Ankara'da kurduğum **MecCode** ile savunma sanayi ve mühendislik firmaları için yerinde (on-premise) çalışan ERP/MRP ve üretim planlama sistemleri geliştiriyorum; geliştirdiğim sistem MY ATAK ve KYM Mühendislik gibi firmalarda aktif kullanımda. Yazılımın yanı sıra sunucu, ağ, yedekleme ve güvenlik tarafını da kuruyor; firmaların kendi veri ve süreçleriyle çalışan özel yapay zeka modelleri eğitiyorum.
 
-<!-- TERMINAL BOOT SCREEN -->
-<img src="./assets/terminal.svg" width="100%" alt="terminal boot screen"/>
+Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi) bilişim teknisyeni olarak görev yapıyor; ağ altyapısı, firewall yapılandırması ve sistem bakımı süreçlerinde çalışıyorum.
 
-<!-- CYBER LOGO + TITLE -->
-<div align="center">
-<br/>
+### Çalışma alanlarım
 
-<img src="./assets/logo.svg" width="160" height="160" alt="cyber logo"/>
+- **ERP / MRP sistemleri** — üretim planlama, stok, personel, mesai ve puantaj modülleri; mevcut yazılımlarla API entegrasyonu
+- **Kuruma özel yapay zeka modelleri** — firmanın kendi verisiyle eğitilen, veri dışarı çıkmadan çalışan çözümler
+- **Sunucu ve sistem** — fiziksel ve sanal sunucular, Linux/Windows yönetimi, veritabanı, yedekleme ve felaket kurtarma
+- **Ağ altyapısı** — kablolama ve fiber, yönetilebilir switch/router, VLAN segmentasyonu, site-to-site VPN
+- **Siber güvenlik** — zafiyet taraması ve sızma testi, donanımsal firewall, 2FA, yetki yönetimi, merkezi loglama
 
-<br/><br/>
+### Teknolojiler
 
-<img src="./assets/operator_card.svg" width="100%" alt="operator card"/>
-
-</div>
-
-<!-- TECH STACK -->
-<div align="center">
-
-### `[ WEAPONS LOADOUT ]`
-
-**Languages**
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Diller**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Frontend**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D)
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Backend ve Veritabanı**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Backend & Databases**
+**Altyapı ve Güvenlik**
+![Linux](https://img.shields.io/badge/Linux-333?style=flat-square&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat-square)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+> Çalışmalarımın büyük bölümü müşteri firmalara ait özel repolarda olduğu için bu profilde yalnızca küçük bir kısmı görünüyor.
 
-**DevOps & Tools**
+<br/>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+<details>
+<summary><b>🇬🇧 English</b></summary>
 
-**`[ OFFENSIVE SECURITY TOOLS ]`**
+<br/>
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logoColor=white)
+**Software &amp; Systems Engineer · Founder of [MecCode](https://meccode.com/) · Ankara, Türkiye**
 
-</div>
+### About
 
-<!-- CONNECT -->
-<div align="center">
+I build custom business software together with the infrastructure it runs on.
 
-### `[ OPEN CHANNELS ]`
+Through **MecCode**, the company I founded in Ankara, I develop on-premise ERP/MRP and production-planning systems for defence-industry and engineering companies — currently in active use at firms such as MY ATAK and KYM Mühendislik. Alongside the software I set up the servers, networking, backup and security that keep it running, and I train company-specific AI models on clients' own data and processes.
 
-<a href="https://instagram.com/emir_celiksu" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-FF0040?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0009" />
-</a>
-&nbsp;
-<a href="https://github.com/emirceliksu" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-FF0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0009" />
-</a>
+I also work as an IT technician at **DHMİ** (General Directorate of State Airports Authority), handling network infrastructure, firewall configuration and system maintenance.
 
-</div>
+### What I work on
 
-<!-- SYSTEM METRICS -->
-<div align="center">
+- **ERP / MRP systems** — production planning, stock, personnel, overtime and payroll modules; API integration with existing software
+- **Company-specific AI models** — trained on in-house data, deployed so nothing leaves the network
+- **Servers &amp; infrastructure** — physical and virtual servers, Linux/Windows administration, databases, backup and disaster recovery
+- **Networking** — structured cabling and fiber, managed switches and routers, VLAN segmentation, site-to-site VPN
+- **Security** — vulnerability scanning and penetration testing, hardware firewalls, 2FA, access control, centralised logging
 
-### `[ SYSTEM METRICS ]`
+> Most of my work lives in private client repositories, so this profile shows only a small part of it.
 
-<img src="./assets/stats.svg" width="100%" alt="system metrics"/>
+</details>
 
-</div>
+### İstatistikler
 
-<!-- CONTRIBUTION SNAKE -->
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=emirceliksu&show_icons=true&hide_border=true&theme=graywhite&hide_title=true" height="150" alt="GitHub istatistikleri"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirceliksu&layout=compact&hide_border=true&theme=graywhite" height="150" alt="En çok kullanılan diller"/>
+</p>
 
-### `[ NETWORK ACTIVITY ]`
-
-<img src="./assets/snake.svg" width="100%" alt="contribution snake"/>
-
-</div>
-
-<div align="center">
-
-`[ CONNECTION TERMINATED ]`
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emirceliksu/emirceliksu/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/emirceliksu/emirceliksu/output/github-contribution-grid-snake.svg" alt="Katkı grafiği"/>
+</picture>
