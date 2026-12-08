@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Muhammed Emir Çeliksu — Yazılım ve Sistem Uzmanı, MecCode Kurucusu"/>
+  <img src="./assets/header.svg" width="100%" alt="Muhammed Emir Çeliksu — Yazılım ve Sistem Uzmanı, MecCode Kurucusu"/>
 </p>
 
 <p align="center">
