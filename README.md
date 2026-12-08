@@ -1,7 +1,5 @@
-<h1 align="center">Muhammed Emir Çeliksu</h1>
-
 <p align="center">
-  Yazılım ve Sistem Uzmanı · <a href="https://meccode.com/">MecCode</a> Kurucusu · Ankara, Türkiye
+  <img src="./assets/banner.svg" width="100%" alt="Muhammed Emir Çeliksu — Yazılım ve Sistem Uzmanı, MecCode Kurucusu"/>
 </p>
 
 <p align="center">
@@ -11,6 +9,8 @@
 </p>
 
 ---
+
+<img src="./assets/mark.svg" width="86" align="right" alt=""/>
 
 ### Hakkımda
 
@@ -27,6 +27,10 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi) bilişim teknis
 - **Sunucu ve sistem** — fiziksel ve sanal sunucular, Linux/Windows yönetimi, veritabanı, yedekleme ve felaket kurtarma
 - **Ağ altyapısı** — kablolama ve fiber, yönetilebilir switch/router, VLAN segmentasyonu, site-to-site VPN
 - **Siber güvenlik** — zafiyet taraması ve sızma testi, donanımsal firewall, 2FA, yetki yönetimi, merkezi loglama
+
+<p align="center">
+  <img src="./assets/focus.svg" width="100%" alt="Çalışma alanları"/>
+</p>
 
 ### Teknolojiler
 
