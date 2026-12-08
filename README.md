@@ -18,7 +18,7 @@ Kurumsal yazılım ve bu yazılımın çalıştığı altyapıyı birlikte kuruy
 
 Ankara'da kurduğum **MecCode** ile savunma sanayi ve mühendislik firmaları için yerinde (on-premise) çalışan ERP/MRP ve üretim planlama sistemleri geliştiriyorum; geliştirdiğim sistem MY ATAK ve KYM Mühendislik gibi firmalarda aktif kullanımda. Yazılımın yanı sıra sunucu, ağ, yedekleme ve güvenlik tarafını da kuruyor; firmaların kendi veri ve süreçleriyle çalışan özel yapay zeka modelleri eğitiyorum.
 
-Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi) bilişim teknisyeni olarak görev yapıyor; ağ altyapısı, firewall yapılandırması ve sistem bakımı süreçlerinde çalışıyorum.
+Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi Genel Müdürlüğü) bilgisayar teknisyeni olarak görev yapıyor; donanım kurulumu, bakım-onarım, yazılım kurulumları ve kullanıcı desteği işlerini yürütüyorum.
 
 ### Çalışma alanlarım
 
@@ -89,7 +89,7 @@ I build custom business software together with the infrastructure it runs on.
 
 Through **MecCode**, the company I founded in Ankara, I develop on-premise ERP/MRP and production-planning systems for defence-industry and engineering companies — currently in active use at firms such as MY ATAK and KYM Mühendislik. Alongside the software I set up the servers, networking, backup and security that keep it running, and I train company-specific AI models on clients' own data and processes.
 
-I also work as an IT technician at **DHMİ** (General Directorate of State Airports Authority), handling network infrastructure, firewall configuration and system maintenance.
+I also work as a computer technician at **DHMİ** (General Directorate of State Airports Authority), handling hardware setup, maintenance and repair, software installation and end-user support.
 
 ### What I work on
 
