@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="MEC monogram">
+  <path d="M80 8 L142 44 L142 116 L80 152 L18 116 L18 44 Z" fill="#13293D"/>
+  <path d="M80 20 L132 50 L132 110 L80 140 L28 110 L28 50 Z" fill="none" stroke="#4A90C4" stroke-width="2" opacity="0.6"/>
+  <text x="80" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" letter-spacing="1">MEÇ</text>
+  <rect x="58" y="104" width="44" height="2.5" rx="1.25" fill="#4A90C4"/>
+</svg>
