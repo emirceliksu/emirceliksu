@@ -32,6 +32,25 @@ Aynı zamanda **DHMİ**'de (Devlet Hava Meydanları İşletmesi Genel Müdürlü
   <img src="./assets/focus.svg" width="100%" alt="Çalışma alanları"/>
 </p>
 
+### Öne çıkan projeler
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/emirceliksu/netscope"><img src="https://raw.githubusercontent.com/emirceliksu/netscope/main/docs/images/ozet-kart.png" alt="netscope rapor özeti" width="440"/></a><br/>
+<b><a href="https://github.com/emirceliksu/netscope">netscope</a></b><br/>
+Kurumsal ağlar için nmap tabanlı keşif, zafiyet takibi, pcap trafik ve Wi-Fi analizi. Sonuçları rapor sitesine, PDF'e ve canlı panele çevirir; CISA KEV/EPSS ile bulguları önceliklendirir, SIEM'e CEF/SARIF aktarır.<br/>
+<sub><code>Python</code> · <code>nmap</code> · <code>SQLite</code> · <code>Docker</code></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/emirceliksu/PLAYNEX"><img src="https://raw.githubusercontent.com/emirceliksu/PLAYNEX/main/docs/images/home.png" alt="PLAYNEX keşfet sayfası" width="440"/></a><br/>
+<b><a href="https://github.com/emirceliksu/PLAYNEX">PLAYNEX</a></b><br/>
+Tarayıcıdan oynanan 2D ve 3D oyunları tek hesap, profil, skor ve sıralama altyapısında birleştiren oyun platformu.<br/>
+<sub><code>TypeScript</code> · <code>Phaser</code> · <code>3D</code></sub>
+</td>
+</tr>
+</table>
+
 ### Teknolojiler
 
 **Diller**
@@ -98,6 +117,11 @@ I also work as a computer technician at **DHMİ** (General Directorate of State 
 - **Servers &amp; infrastructure** — physical and virtual servers, Linux/Windows administration, databases, backup and disaster recovery
 - **Networking** — structured cabling and fiber, managed switches and routers, VLAN segmentation, site-to-site VPN
 - **Security** — vulnerability scanning and penetration testing, hardware firewalls, 2FA, access control, centralised logging
+
+### Featured projects
+
+- **[netscope](https://github.com/emirceliksu/netscope)** — nmap-based network discovery, vulnerability tracking, pcap traffic and Wi-Fi analysis for corporate networks. Produces a report site, PDF and live dashboard; prioritises findings with CISA KEV/EPSS and exports CEF/SARIF to a SIEM. *Python, nmap, SQLite, Docker.*
+- **[PLAYNEX](https://github.com/emirceliksu/PLAYNEX)** — a browser game platform that brings 2D and 3D games together under one account, profile, score and leaderboard system. *TypeScript, Phaser.*
 
 > Most of my work lives in private client repositories, so this profile shows only a small part of it.
 
